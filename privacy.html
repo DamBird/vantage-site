@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Vantage</title>
+<meta name="description" content="Privacy Policy for Vantage, the unit roster and accountability app.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  :root { --bg: #0f1115; --card: #181b22; --text: #e8eaed; --muted: #9aa1ab; --accent: #e0454b; --line: #262a33; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 44px 0 6px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 48px; height: 48px; border-radius: 11px; }
+  h1 { font-size: 26px; letter-spacing: -0.4px; margin: 22px 0 6px; }
+  .updated { color: var(--muted); font-size: 14px; }
+  section { padding: 18px 0; }
+  section h2 { font-size: 19px; margin-bottom: 10px; letter-spacing: -0.2px; }
+  p, li { color: var(--muted); }
+  p + p, ul { margin-top: 10px; }
+  li { margin-left: 20px; margin-top: 4px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { border-top: 1px solid var(--line); margin-top: 36px; padding: 24px 0 44px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="assets/icon.png" alt="Vantage app icon">
+      <span>Vantage</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: November 25, 2026</p>
+  </header>
+
+  <section>
+    <p>
+      Vantage (&ldquo;the app&rdquo;, &ldquo;we&rdquo;) is a unit roster and accountability app.
+      This policy explains what information is collected, how it is used, and the choices
+      you have. We do not sell your data and we do not use it for advertising.
+    </p>
+  </section>
+
+  <section>
+    <h2>Information we collect</h2>
+    <ul>
+      <li><strong>Account information</strong> — your email address, display name, rank, and role within a unit, used to sign you in and show your identity to other members of your unit.</li>
+      <li><strong>Roster and duty data</strong> — the people, statuses, duty assignments, announcements, and reports entered by unit members. Unit admins control this content.</li>
+      <li><strong>Device and notification data</strong> — push notification tokens and basic app diagnostics needed to deliver notifications and keep the app working.</li>
+    </ul>
+    <p>Payment information is not collected. The app does not use third-party advertising or analytics SDKs.</p>
+  </section>
+
+  <section>
+    <h2>How information is used</h2>
+    <ul>
+      <li>To provide the app&rsquo;s features: roster management, accountability runs, duty rosters, announcements, and reports.</li>
+      <li>To send push notifications you have enabled (status changes, duty, announcements, messages).</li>
+      <li>To maintain security: sign-in, account recovery, app lock, and auditing of sensitive actions.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Storage and security</h2>
+    <p>
+      Data is stored in <a href="https://supabase.com">Supabase</a> (Postgres, Auth, storage) and is transmitted over encrypted connections.
+      Access is restricted by row-level security so unit members only see their own unit&rsquo;s data.
+    </p>
+  </section>
+
+  <section>
+    <h2>Sharing</h2>
+    <p>
+      Data is shared only with other members of your unit (as the app is designed to work)
+      and with our infrastructure provider (Supabase) to operate the service.
+      We do not sell or rent personal information, and we do not share it for advertising.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data retention and deletion</h2>
+    <p>
+      Data is kept while your account or unit is active. You can delete your account and its
+      data at any time from Settings → Delete Account in the app. Unit admins can remove
+      roster entries; entries that carry history are deactivated rather than destroyed so
+      past reports stay accurate.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
+  </section>
+
+  <section>
+    <h2>Your choices</h2>
+    <ul>
+      <li>Turn push notifications on or off per category in the app&rsquo;s settings, or in your device settings.</li>
+      <li>Update your profile information in the app.</li>
+      <li>Request access to or deletion of your personal information (contact below).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. Material changes will be reflected on this page with an updated date.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Questions about privacy? Open an issue on the
+      <a href="https://github.com/DamBird/vantage-site/issues">Vantage support tracker</a>.
+    </p>
+  </section>
+
+  <footer>
+    <span>© 2026 DamBird. All rights reserved.</span>
+    &nbsp;·&nbsp; <a href="index.html">Back to Vantage home</a>
+  </footer>
+</div>
+</body>
+</html>

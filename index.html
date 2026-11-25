@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantage — Roster &amp; Accountability for Small Units</title>
+<meta name="description" content="Vantage is a unit roster and accountability app for small Marine units. Track who's in the unit, run quick accountability checks, and produce a morning report.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #181b22;
+    --text: #e8eaed;
+    --muted: #9aa1ab;
+    --accent: #e0454b;
+    --line: #262a33;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 48px 0 8px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand img { width: 64px; height: 64px; border-radius: 15px; }
+  .brand h1 { font-size: 28px; letter-spacing: -0.5px; }
+  .brand p { color: var(--muted); }
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 32px;
+    margin: 28px 0;
+  }
+  .hero h2 { font-size: 26px; letter-spacing: -0.5px; margin-bottom: 10px; }
+  .hero p { color: var(--muted); max-width: 620px; }
+  section { padding: 24px 0; }
+  section h2 { font-size: 21px; margin-bottom: 16px; letter-spacing: -0.3px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .feature {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+  .feature h3 { font-size: 16px; margin-bottom: 6px; }
+  .feature p { color: var(--muted); font-size: 14.5px; }
+  details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 10px;
+  }
+  details summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--muted); margin-top: 10px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .contact {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px;
+    margin-top: 14px;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 40px;
+    padding: 26px 0 46px;
+    color: var(--muted);
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="assets/icon.png" alt="Vantage app icon">
+      <div>
+        <h1>Vantage</h1>
+        <p>Roster &amp; accountability for small units</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h2>Know where your unit stands — every morning.</h2>
+    <p>
+      Vantage is a unit roster and accountability app built for small Marine units.
+      Track who&rsquo;s in the unit, what&rsquo;s going on with each person today, run quick
+      accountability checks with a swipe deck, and produce a morning report — with
+      per-unit wording, push notifications, and an app lock.
+    </p>
+  </div>
+
+  <section>
+    <h2>What Vantage does</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Roster</h3>
+        <p>People with rank, MOS, squad, and notes. Ranked sorting, search, CSV import, and per-unit MOS nicknames.</p>
+      </div>
+      <div class="feature">
+        <h3>Daily statuses</h3>
+        <p>See at a glance who&rsquo;s present, who&rsquo;s out and why, with a full status-change history.</p>
+      </div>
+      <div class="feature">
+        <h3>Accountability runs</h3>
+        <p>A swipe deck of everyone without a status: Here, Late, or add a status — then an end-of-run summary and run history.</p>
+      </div>
+      <div class="feature">
+        <h3>Duty roster</h3>
+        <p>OOD, CQ, staff duty — free-text duty assignments per day, with push when duty is posted.</p>
+      </div>
+      <div class="feature">
+        <h3>Announcements</h3>
+        <p>Admins broadcast a short note with push to every roster member, kept as in-app history.</p>
+      </div>
+      <div class="feature">
+        <h3>Morning report &amp; insights</h3>
+        <p>A count-focused report for unit leadership, activity charts, and a per-Marine accountability breakdown. Export to PDF or CSV.</p>
+      </div>
+      <div class="feature">
+        <h3>Push notifications</h3>
+        <p>Status changes, duty assignments, announcements, and message pushes — with per-account toggles.</p>
+      </div>
+      <div class="feature">
+        <h3>App lock</h3>
+        <p>Require Face ID or your device passcode to open the app, with an auto-lock timeout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Support</h2>
+    <details>
+      <summary>How do I get an account?</summary>
+      <p>Accounts are created by unit administrators through roster invites. If you need access to your unit&rsquo;s roster, ask your unit admin to send you an invite.</p>
+    </details>
+    <details>
+      <summary>How do I change my unit&rsquo;s wording (e.g. &ldquo;Marine&rdquo; → something else)?</summary>
+      <p>Unit admins can rename terminology (unit member label, rank labels, status wording) in Roster Settings → Terminology. Everything in the app follows your wording.</p>
+    </details>
+    <details>
+      <summary>Where is my data stored?</summary>
+      <p>Roster and account data is stored securely in Supabase and pushed to your device only after you sign in. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </details>
+    <details>
+      <summary>How do I delete my account and data?</summary>
+      <p>Use Settings → Delete Account inside the app. That removes your account and data — contact support below if you need anything removed that a roster admin controls.</p>
+    </details>
+    <details>
+      <summary>I found a bug or have a feature request.</summary>
+      <p>Reach out using the contact options below — bug reports and feature requests are both welcome.</p>
+    </details>
+    <div class="contact">
+      <p><strong>Need more help?</strong></p>
+      <p>
+        Open an issue on the
+        <a href="https://github.com/DamBird/vantage-site/issues">Vantage support tracker</a>
+        — bug reports and feature requests are both welcome.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 DamBird. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy Policy</a></span>
+  </footer>
+</div>
+</body>
+</html>
